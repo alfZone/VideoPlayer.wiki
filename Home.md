@@ -12,3 +12,11 @@ The class can be used to present a set of videos that can be on the machine itse
 `$player->setLoop(0);`
 
 `$player->doHTML();`
+
+# Video size
+
+By default the video is 320x240.
+
+These dimensions can be changed using the public `setDimention($width, $height)` method.
+
+You can also change the width using public `setWidth($width)` or the height using public `setHeight($height)`.
