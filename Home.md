@@ -20,3 +20,11 @@ By default the video is 320x240.
 These dimensions can be changed using the public `setDimention($width, $height)` method.
 
 You can also change the width using public `setWidth($width)` or the height using public `setHeight($height)`.
+
+# List of Videos
+
+The videos to be played can be added using the public `addVideo($newVideo)` method or alternatively using the public `setVideos($listOfVideos)` method providing a comma-separated list of videos.
+
+example:
+
+`$player->setVideos('http://www.w3schools.com/html/movie.mp4,http://www.w3schools.com/html/mov_bbb.mp4,http://www.w3schools.com/html/movie.mp4');`
