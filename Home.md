@@ -28,3 +28,8 @@ The videos to be played can be added using the public `addVideo($newVideo)` meth
 example:
 
 `$player->setVideos('http://www.w3schools.com/html/movie.mp4,http://www.w3schools.com/html/mov_bbb.mp4,http://www.w3schools.com/html/movie.mp4');`
+
+
+# Automatic start of the video
+
+The video can start automatically using the public `setAutoplay($autoplay)` method, providing 1 or "autoplay" as parameter.
