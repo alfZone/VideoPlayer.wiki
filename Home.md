@@ -33,3 +33,8 @@ example:
 # Automatic start of the video
 
 The video can start automatically using the public `setAutoplay($autoplay)` method, providing 1 or "autoplay" as parameter.
+
+
+# Looped
+
+With the method public `setLoop($loop)` passing the value 1 the list will continue in loop, and with the value 0 the list will only be played once.
